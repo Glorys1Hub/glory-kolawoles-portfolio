@@ -1,0 +1,60 @@
+body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f9f9fb;
+    }
+    .navbar a {
+        color: #633f24;
+    }
+    .hero {
+      background: linear-gradient(135deg, #d2b48c, #a47551, #633f24); /* nude to brown */
+     color: white;
+      padding: 120px 20px;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+    .hero img {
+    border: 4px solid white;
+    object-fit: cover;
+}
+    .section-title {
+      margin-bottom: 30px;
+      font-weight: bold;
+      color: #633f24;
+      text-align: center;
+    }
+    .skill-badge {
+      background: #633f24;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 25px;
+      margin: 5px;
+      display: inline-block;
+      font-size: 0.9rem;
+    }
+    .card {
+      border: none;
+      border-radius: 15px;
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    }
+    .container img {
+        height: 200px;
+        object-fit: cover;
+        border-radius: 5px;
+    }
+    footer {
+      background: #633f24;
+      color: #ccc;
+      padding: 15px;
+    }
+
+    .hero h1{
+        text-align: center;
+    }
+    
+
